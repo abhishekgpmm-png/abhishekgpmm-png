@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm Abhishek GP
 
-<!--
-**abhishekgpmm-png/abhishekgpmm-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **3rd Year Information Science & Engineering Student @ NIE, Mysuru**
 
-Here are some ideas to get you started:
+💻 **Aspiring Software Engineer | Web Developer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies & Skills
+
+**Languages:** Java • JavaScript • C • SQL
+**Web:** HTML • CSS • JavaScript • Node.js • Express.js
+**Database:** MySQL • DBMS • SQL
+**Core:** Data Structures & Algorithms • OOP • Git & GitHub
+**Tools:** VS Code • Eclipse • Postman • Git
+
+🌱 Currently learning **Advanced DSA, Backend Development & Software Engineering**
+
+🚀 Building real-world projects and turning ideas into practical solutions.
+
+> **Learn • Build • Solve • Grow**
